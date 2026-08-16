@@ -10,7 +10,7 @@
 </p>
 
 <h4 align="center">
-  <a href="https://github.com/AsphodelRem/RAGU/blob/main/LICENSE">
+  <a href="https://github.com/RaguTeam/RAGU/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="RAGU is under the MIT license." alt="RAGU"/>
   </a>
   <img src="https://img.shields.io/badge/python->=3.10-blue">
@@ -71,7 +71,7 @@ Our huggingface community is [here](https://huggingface.co/RaguTeam/)
 ## Install
 The recommended way is a local build:
 ```commandline
-git clone https://github.com/AsphodelRem/RAGU.git
+git clone https://github.com/RaguTeam/RAGU.git
 cd RAGU
 uv pip install -e .
 ```
