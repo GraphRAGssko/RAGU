@@ -1,0 +1,32 @@
+
+
+(RAGU) (base) jeff3@jeff3:~/pro-antigravity/graphRAG/RAGU/zzz_ssko_test/ragu_working_dir/preview_knowledge_graph$ ll
+total 4700
+drwxrwxr-x 2 jeff3 jeff3    4096 Aug 17 16:11 ./
+drwxrwxr-x 3 jeff3 jeff3    4096 Aug 17 16:11 ../
+-rw-rw-r-- 1 jeff3 jeff3  132701 Aug 17 16:11 knowledge_graph.gml
+-rw------- 1 jeff3 jeff3   16683 Aug 17 16:11 kv_chunks.json
+-rw------- 1 jeff3 jeff3   11052 Aug 17 16:11 kv_community.json
+-rw------- 1 jeff3 jeff3   33732 Aug 17 16:11 kv_community_summary.json
+-rw------- 1 jeff3 jeff3  261693 Aug 17 16:11 vdb_chunk.json
+-rw------- 1 jeff3 jeff3 1723147 Aug 17 16:11 vdb_entity.json
+-rw------- 1 jeff3 jeff3 2609220 Aug 17 16:11 vdb_relation.json
+(RAGU) (base) jeff3@jeff3:~/pro-antigravity/graphRAG/RAGU/zzz_ssko_test/ragu_working_dir/preview_knowledge_graph$ cat vdb_chunk.json | jq | grep -i "__id__" | wc -l
+15
+
+
+(RAGU) (base) jeff3@jeff3:~/pro-antigravity/graphRAG/RAGU/zzz_ssko_test/ragu_working_dir/preview_knowledge_graph$ ll
+total 1968
+drwxrwxr-x 2 jeff3 jeff3    4096 Aug 19 16:39 ./
+drwxrwxr-x 3 jeff3 jeff3    4096 Aug 19 16:34 ../
+-rw-rw-r-- 1 jeff3 jeff3   55895 Aug 19 16:39 knowledge_graph.gml
+-rw------- 1 jeff3 jeff3   14830 Aug 19 16:39 kv_chunks.json
+-rw------- 1 jeff3 jeff3    4794 Aug 19 16:39 kv_community.json
+-rw------- 1 jeff3 jeff3   24894 Aug 19 16:39 kv_community_summary.json
+-rw------- 1 jeff3 jeff3   80215 Aug 19 16:39 vdb_chunk.json
+-rw------- 1 jeff3 jeff3  727376 Aug 19 16:39 vdb_entity.json
+-rw------- 1 jeff3 jeff3 1084086 Aug 19 16:39 vdb_relation.json
+(RAGU) (base) jeff3@jeff3:~/pro-antigravity/graphRAG/RAGU/zzz_ssko_test/ragu_working_dir/preview_knowledge_graph$
+
+(RAGU) (base) jeff3@jeff3:~/pro-antigravity/graphRAG/RAGU/zzz_ssko_test/ragu_working_dir/preview_knowledge_graph$ cat vdb_chunk.json | jq | grep -i "__id__" | wc -l
+4

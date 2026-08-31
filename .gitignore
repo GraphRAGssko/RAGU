@@ -2,6 +2,7 @@ checkpoints/
 benchmark/*.json
 ragu_working_dir/
 *.html
+zzz_ssko_test/ApeRAG
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

@@ -183,7 +183,7 @@ class TwoStageArtifactsExtractorLLM(BaseArtifactExtractor):
                     entity_type=entity_model.entity_type,
                     description=entity_model.description,
                     source_chunk_id=[chunk.id],
-                    documents_id=[],
+                    documents_id=[chunk.doc_id] if getattr(chunk, "doc_id", None) else [],
                     clusters=[],
                 )
                 current_chunk_entities.append(entity)

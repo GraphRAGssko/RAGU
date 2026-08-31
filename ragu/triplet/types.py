@@ -87,3 +87,30 @@ NEREL_RELATION_TYPES = [
     "WORKPLACE (links a person to the organization they work for)",
     "WORKS_AS (links a person to their profession or job title)",
 ]
+
+FAIRY_TALE_ENTITY_TYPES = [
+    "PERSON (a human being, including full names and nicknames)",
+    "FAMILY (a family name or a family as a social unit)",
+    "PROFESSION (a job title or occupation)",
+    "EVENT (a named event or a concrete occurrence)",
+    "TIME (a time expression)",
+    "ORDINAL (an ordinal number)",
+    "FACILITY (a man‑made structure)",
+    "LOCATION (a geographic location)",
+    "PRODUCT (a significant item, artifact, or magical object)",
+]
+
+FAIRY_TALE_RELATION_TYPES = [
+    "RELATIVE (a general family tie)",
+    "SIBLING (a sibling connection)",
+    "PARENT_OF (a parent-child relation)",
+    "SPOUSE (a marriage tie)",
+    "PARTICIPANT_IN (characters taking part in events)",
+    "TAKES_PLACE_IN (where events happen)",
+    "START_TIME (event start boundary)",
+    "END_TIME (event end boundary)",
+    "LOCATED_IN (objects or smaller facilities inside larger ones)",
+    "PLACE_RESIDES_IN (where characters live)",
+    "OWNER_OF (possession of key items)",
+    "INANIMATE_INVOLVED (objects crucial to an event)",
+]

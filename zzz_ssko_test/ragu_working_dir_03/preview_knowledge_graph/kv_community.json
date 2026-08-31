@@ -1,0 +1,89 @@
+{
+  "com-e61ef30e43ac56b333cb3e6ee1fa92fc": {
+    "level": 0,
+    "cluster_id": 0,
+    "entity_ids": [
+      "ent-04d848f25db3152bea7f8f0c236cc5f3",
+      "ent-1f351c32d0d97d52c3b194dcb0c182a4",
+      "ent-24ad928487c67bff5211d8fa9e610404",
+      "ent-3b2c2a69dbb9bfaa3f4923986d403097",
+      "ent-4fec31bd510ceb93a88373459d0dc9d8",
+      "ent-54149b0bd454f217418f150c9b0d2417",
+      "ent-618a4ccb4394812264311c7d5e287fd8",
+      "ent-700c50d20e72f95d9984b9320e57bdf9",
+      "ent-74543b04c4bc54baedf4a11b87932433",
+      "ent-9d742bcf50d8fe7d89a2b629bd81a9b9",
+      "ent-c59d5c6e2285f1465a07c0ccfe17945b",
+      "ent-e07c9a4f291e21bb2d556a7b94a7ca25",
+      "ent-e6d5fd8a485e12e3ef64eb2e398986f3",
+      "ent-e7f0516d37f858357e6a7dfbfc1d7d17",
+      "ent-fa6503033364308c04e80489e9a4affc"
+    ],
+    "relation_ids": [
+      "rel-05a26e6ba53adc09b5b4707b7de8b3c7",
+      "rel-1291afa3917b524a709238fbc3d00fff",
+      "rel-6534a4b126e37ee2d164766ec427ff91",
+      "rel-7a022fa9821e3f2b359090546ff25d9d",
+      "rel-7c13d73d1c193e938175f57c990df3a3",
+      "rel-7e5c1cc6e8697d68a5331a6a9d41a3be",
+      "rel-97083aa7e41c28ec59fb91cd7ed2f05d",
+      "rel-9858fe8065607b27bd8fecab6ca76c06",
+      "rel-a45fd785aca7653e2797f9e6f30a742d",
+      "rel-a715f8aafd6a8e3e0de3a9fc0200028f",
+      "rel-b4567ec0999a86ea32fbf42f8376515a",
+      "rel-e1c429cf713767b8293099518cfc34c2",
+      "rel-e24da2826882c1124749335052f20bcb",
+      "rel-efb3c7261add4cd9e4cbcb31e06bc016",
+      "rel-f19a6b9fc124285344c022b3b9f3ac1a"
+    ]
+  },
+  "com-36f89ef5a7c959c381f9918ec4cfc92e": {
+    "level": 0,
+    "cluster_id": 1,
+    "entity_ids": [
+      "ent-6c314d332f61fbaff80a1174ffee4c24",
+      "ent-aceea505a54d1786aeb095a2883ae77c"
+    ],
+    "relation_ids": [
+      "rel-842f87dbde52bffbe23580dc72708d9e"
+    ]
+  },
+  "com-5125a209835f486634f64b66a203c0cb": {
+    "level": 0,
+    "cluster_id": 2,
+    "entity_ids": [
+      "ent-028ddfa711b5bc3a262ac88a4c675aa6",
+      "ent-20332050feda5563a3e294c018217ce7",
+      "ent-c323243ec86b9fcdb1bb9de9b4e47c99",
+      "ent-fb0108af8561375cd0ffee0fb49e3d5f"
+    ],
+    "relation_ids": [
+      "rel-5a44e354a534299de3fa5460bca72ea2",
+      "rel-9cefd01466713f3f53528ce9724dbecc",
+      "rel-a5e798c67645dee82a4b9e589877bbef"
+    ]
+  },
+  "com-c7f16fb4d0aa363c9225fe4bb4aac061": {
+    "level": 0,
+    "cluster_id": 3,
+    "entity_ids": [
+      "ent-0385e8bdefdfb5fd43390fb8c8791623",
+      "ent-7f661ed4bdafc75ebf8c5b2480e66c72"
+    ],
+    "relation_ids": [
+      "rel-4362227e7973cac87954fdc903119d3d"
+    ]
+  },
+  "com-bb5742c370c75b097b4869c059f0b9c7": {
+    "level": 0,
+    "cluster_id": 4,
+    "entity_ids": [
+      "ent-557576324df9e5235801620c02b6d878",
+      "ent-99913b5c726dcca16e330041f693b3b8"
+    ],
+    "relation_ids": [
+      "rel-76c8a9c6d87a33e1b4ead1f5cd990f20",
+      "rel-beec0ea6b55a72ac17e1e8a6e1ecd939"
+    ]
+  }
+}
