@@ -71,7 +71,7 @@ Our huggingface community is [here](https://huggingface.co/RaguTeam/)
 ## Install
 RAGU 도 역시 uv 로 빌드하면 됩니다. 
 
-zzz_ssko_test 밑에 설치절차.ipynb 파일에 전체 명령어가 들어 있습니다.
+zzz_ssko_test 밑에 "설치절차.ipynb" 파일에 전체 명령어가 들어 있습니다.
 
 그리고 NEREL 스키마의 문제로 
 ragu/triplet/types.py 에 FAIRY_TALE_ENTITY_TYPES 와 FAIRY_TALE_RELATION_TYPES 를 추가하였습니다.
