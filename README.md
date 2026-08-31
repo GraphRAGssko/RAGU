@@ -77,4 +77,5 @@ zzz_ssko_test 밑에 설치절차.ipynb 파일에 전체 명령어가 들어 있
 ragu/triplet/types.py 에 FAIRY_TALE_ENTITY_TYPES 와 FAIRY_TALE_RELATION_TYPES 를 추가하였습니다.
 my_test*.py 와 my_test*.ipynb 에 제가 실험한 내용이 있습니다.
 신데렐라를 위 fairy tale 스키마로 entity 와 relation 을 추출하였고...
+docs/en/ontology_for_fairy_tale.md 참조하세요.
 ```
